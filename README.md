@@ -22,6 +22,8 @@
 - **Context:** Saturday's flush to $40,892 (near three-year low) was followed by a strong rebound, driven by easing quantum-encryption fears plus dip-buying.
 - **Catalyst timing:** FOMC decision 2026-12-10 03:00 CST — inside the call window's next 24 hours.
 - **How to verify the invalidation:** check the Binance BTC/USDT daily candle for 2026-12-09 — if the daily close prints below $45,800, the call is wrong; otherwise it stands.
+- **How to verify the target:** a 2026-12-09 daily high at or above $49,500 confirms the grind-higher path; $50,000 is the round-number extension of the same move.
+- **Why $45,800, not a round number:** it sits just under the 2026-12-07 intraday low of $45,868, so a close below it means the rebound's base has failed — a falsifiable line, not a feeling.
 
 ## Run It
 
